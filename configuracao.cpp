@@ -71,7 +71,15 @@ void configurarJogo(Jogo &jogo) {
 
 // Inicializar o tabuleiro e o estado do jogo
 void iniciarJogo(Jogo &jogo) {
-     // A implementar
+    // Percorrer todas as linhas do tabuleiro
+    for (int linha = 0; linha < jogo.dimensao; linha++)
+    {   // Percorrer todas as colunas da linha atual
+        for (int coluna = 0; coluna < jogo.dimensao; coluna++)
+        {
+            // Inicializar a célula com zero (casa vazia)
+            jogo.tabuleiro[linha][coluna] = 0;
+        }
+    }
 }
 
 // Gerar uma nova peca numa posicao vazia
